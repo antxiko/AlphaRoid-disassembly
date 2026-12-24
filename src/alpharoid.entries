@@ -1,0 +1,50 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x4010   # INIT
+0x4185   # gancho H.TIMI (0xFD9F): 0x4062 escribe F7, ranura, 4185, C9
+0x4139   # biblioteca: hermana de 0x4125 (GTSTCK en bucle); nadie la llama
+0x415b   # biblioteca: hermana de 0x4147 (GTTRIG en bucle); nadie la llama
+0x4193   # biblioteca: ei / ret suelto; nadie la llama
+0x4195   # biblioteca: di / ret suelto; nadie la llama
+0x52f1   # pinta un caracter de 2x2; nadie la llama (se busca en el informe)
+0x57c8   # vuelta de los movimientos: 0x57AB la mete en la pila antes del ret de 0x57C7
+0x6b18   # vuelta de las posturas del jugador: 0x6B01 la mete en la pila antes del ret de 0x6B17
+0x7251   # vuelta de las posturas del contrario: 0x723D la mete en la pila antes del ret de 0x7250
+0x72a7   # vuelta de las posturas del contrario: 0x728E la mete en la pila antes del ret de 0x72A6
+0x5811   # tabla 0x5774, movimiento de la especie 0 (ret de 0x57C7)
+0x5831   # tabla 0x5774, movimiento de la especie 1 (ret de 0x57C7)
+0x5888   # tabla 0x5774, movimiento de la especie 2 (ret de 0x57C7)
+0x58dc   # tabla 0x5774, movimiento de la especie 3 (ret de 0x57C7)
+0x591b   # tabla 0x5774, movimiento de la especie 4 (ret de 0x57C7)
+0x5e59   # tabla 0x5774, movimiento de la especie 5 (ret de 0x57C7)
+0x5f1f   # tabla 0x5774, movimiento de la especie 6 (ret de 0x57C7)
+0x5a9f   # tabla 0x5774, movimiento de la especie 7 (ret de 0x57C7)
+0x5b85   # tabla 0x5774, movimiento de la especie 8 (ret de 0x57C7)
+0x5b01   # tabla 0x5774, movimiento de la especie 9 (ret de 0x57C7)
+0x5c4d   # tabla 0x5774, movimiento de la especie 13 (ret de 0x57C7)
+0x5d92   # tabla 0x5774, movimiento de la especie 14 (ret de 0x57C7)
+0x5d3a   # tabla 0x5774, movimiento de la especie 15 (ret de 0x57C7)
+0x5cb9   # tabla 0x5774, movimiento de la especie 16 (ret de 0x57C7)
+0x5a12   # tabla 0x5774, movimiento de la especie 18 (ret de 0x57C7)
+0x599a   # tabla 0x5774, movimiento de la especie 19 (ret de 0x57C7)
+0x57e3   # tabla 0x5774, movimiento de la especie 21 (ret de 0x57C7)
+0x6bb4   # tabla 0x6AC0, postura 0 del jugador (ret de 0x6B17)
+0x6eb1   # tabla 0x6AC0, postura 1 del jugador (ret de 0x6B17)
+0x6f4a   # tabla 0x6AC0, postura 2 del jugador (ret de 0x6B17)
+0x6ebc   # tabla 0x6AC0, postura 3 del jugador (ret de 0x6B17)
+0x6e5d   # tabla 0x6AC0, postura 4 del jugador (ret de 0x6B17)
+0x6d76   # tabla 0x6AC0, postura 5 del jugador (ret de 0x6B17)
+0x711f   # tabla 0x6AC0, postura 7 del jugador (ret de 0x6B17)
+0x6e0c   # tabla 0x6AC0, postura 10 del jugador (ret de 0x6B17)
+0x6d85   # tabla 0x6AC0, postura 11 del jugador (ret de 0x6B17)
+0x6f86   # tabla 0x6AC0, postura 15 del jugador (ret de 0x6B17)
+0x6ff1   # tabla 0x6AC0, postura 22 del jugador (ret de 0x6B17)
+0x70c2   # tabla 0x6AC0, postura 24 del jugador (ret de 0x6B17)
+0x7411   # tabla 0x71C2, contrario 0 (ret de 0x7250)
+0x748d   # tabla 0x71C2, contrario 1 (ret de 0x7250)
+0x751f   # tabla 0x71C2, contrario 2 (ret de 0x7250)
+0x75d2   # tabla 0x71C2, contrario 3 (ret de 0x7250)
+0x7357   # tabla 0x71C2, contrario 4 (ret de 0x7250)
+0x735d   # tabla 0x71C2, contrario 5 (ret de 0x7250)
+0x7635   # tabla 0x71CE, estado 0x16 del contrario (ret de 0x72A6)
+0x76d5   # tabla 0x71CE, estado 0x18 del contrario (ret de 0x72A6)
+0x7686   # tabla 0x71CE, estado 0x1A del contrario (ret de 0x72A6)
